@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="/js/posthog.js"></script>
+<script>
+  (function() {
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.dataset.theme = saved;
+      } else {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch (e) {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Enrollment Confirmed | The Ayaan Foundation</title>
+<meta name="description" content="Your enrollment or advisory inquiry with The Ayaan Foundation has been received and confirmed. Welcome to the executive cohort.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5EFE6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1624">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.min.css?v=2.7.1">
+<style>
+.thankyou-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: radial-gradient(circle at 50% 20%, rgba(30, 107, 82, 0.14) 0%, transparent 60%), #0F1624;
+  color: #F5EFE6;
+  transition: background 0.3s, color 0.3s;
+}
+[data-theme="light"] .thankyou-page {
+  background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.16) 0%, transparent 60%), radial-gradient(circle at 80% 70%, rgba(252, 249, 243, 0.78) 0%, transparent 60%), #F5EFE6;
+  color: #14213D;
+}
+.thankyou-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 130px 24px 60px;
+}
+.thankyou-card {
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  background: rgba(23, 33, 51, 0.90);
+  border: 1px solid rgba(110, 231, 183, 0.28);
+  border-radius: 28px;
+  padding: 48px 36px;
+  box-shadow: 0 30px 80px rgba(7, 15, 23, 0.72), 0 0 40px rgba(110, 231, 183, 0.12);
+  backdrop-filter: blur(20px);
+}
+[data-theme="light"] .thankyou-card {
+  background: #FFFFFF;
+  border-color: rgba(30, 107, 82, 0.28);
+  box-shadow: 0 20px 50px rgba(20, 33, 61, 0.10);
+}
+.thankyou-icon {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 24px;
+  color: #1E6B52;
+}
+[data-theme="dark"] .thankyou-icon {
+  color: #6EE7B7;
+}
+.thankyou-title {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+[data-theme="light"] .thankyou-title {
+  color: #14213D;
+}
+.thankyou-desc {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+[data-theme="light"] .thankyou-desc {
+  color: #46536E;
+}
+.ref-box {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px dashed rgba(16, 185, 129, 0.4);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.95rem;
+  color: #6EE7B7;
+  margin-bottom: 32px;
+}
+[data-theme="light"] .ref-box {
+  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: #059669;
+  font-weight: 700;
+}
+.next-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  text-align: left;
+  margin-bottom: 36px;
+}
+.step-card {
+  padding: 18px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+[data-theme="light"] .step-card {
+  background: #ECE2D2;
+  border-color: rgba(143, 106, 22, 0.16);
+  box-shadow: 0 2px 8px rgba(28, 56, 77, 0.04);
+}
+.step-num {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #1E6B52;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+[data-theme="dark"] .step-num {
+  color: #6EE7B7;
+}
+.step-text {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.45;
+}
+[data-theme="light"] .step-text {
+  color: #46536E;
+}
+nav.nav {
+  background: rgba(15, 22, 36, 0.90);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+}
+[data-theme="light"] nav.nav {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom-color: rgba(143, 106, 22, 0.14);
+}
+[data-theme="light"] footer {
+  background: #ECE2D2 !important;
+  color: #46536E !important;
+  border-top-color: rgba(143, 106, 22, 0.14) !important;
+}
+</style>
+</head>
+<body class="thankyou-page">
+
+<!-- Navbar -->
+<nav class="nav">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;">
+    <a class="logo" href="/" aria-label="The Ayaan Foundation home">
+      <img src="/images/logo-icon.png" alt="The Ayaan Foundation Logo" width="40" height="40" style="display:inline-block;vertical-align:middle;object-fit:contain;">
+      <span>The Ayaan Foundation</span><em></em>
+    </a>
+    <div class="nav-actions">
+      <a class="btn btn-outline btn-sm" href="/">Return to Home</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Thank You Stage -->
+<main class="thankyou-stage">
+  <div class="thankyou-card">
+    <svg class="thankyou-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+    </svg>
+    <h1 class="thankyou-title">You're on the Roster!</h1>
+    <p class="thankyou-desc">
+      Thank you for taking the next step in your executive technical leadership journey. Your registration has been securely logged into our admissions registry.
+    </p>
+
+    <div class="ref-box" id="refBox">
+      Reference ID: <span id="refCode">AF-2026-CONFIRMED</span>
+    </div>
+
+    <div class="next-steps-grid">
+      <div class="step-card">
+        <div class="step-num">Step 01</div>
+        <div class="step-text">Check your work inbox for your receipt and cohort onboarding packet.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Step 02</div>
+        <div class="step-text">Receive calendar invitations for your weekly live Tuesday &amp; Thursday evening masterclasses.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Step 03</div>
+        <div class="step-text">Join the private executive Slack/Discord channel to connect with your cohort peers.</div>
+      </div>
+    </div>
+
+    <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;">
+      <a class="btn btn-primary" href="/" style="height:50px;padding:0 28px;font-size:1rem;">Back to Homepage &rarr;</a>
+      <a class="btn btn-outline" href="/#classroom" style="height:50px;padding:0 24px;font-size:1rem;">View Live Classroom</a>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer style="padding:32px 0;text-align:center;border-top:1px solid rgba(255,255,255,0.06);font-size:0.85rem;color:var(--muted);">
+  <div class="wrap">
+    &copy; 2026 The Ayaan Foundation. All rights reserved. <span style="display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:8px;"><a href="/privacy" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Privacy Policy</a><a href="/terms" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Terms of Service</a><a href="https://www.linkedin.com/company/ayaanfoundation/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">LinkedIn</a><a href="https://www.instagram.com/theayaanfoundation15?jplx=bDIyZmczOHV4MW1v" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Instagram</a></span>
+  </div>
+</footer>
+
+<script>
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    const ref = params.get('ref') || params.get('reference');
+    if (ref) {
+      document.getElementById('refCode').textContent = ref;
+    }
+  })();
+</script>
+
+</body>
+</html>

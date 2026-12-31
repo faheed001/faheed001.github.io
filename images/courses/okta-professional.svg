@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg_okcp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1624"/>
+      <stop offset="55%" stop-color="#14213D"/>
+      <stop offset="100%" stop-color="#1E3056"/>
+    </linearGradient>
+    <linearGradient id="gold_okcp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5EFE6"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="btm_okcp" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1624" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090E18" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg_okcp)"/>
+  <g transform="translate(400, 210)">
+    <circle cx="0" cy="0" r="82" fill="rgba(212, 175, 55, 0.14)" stroke="url(#gold_okcp)" stroke-width="5"/>
+    <circle cx="0" cy="0" r="46" fill="#0F1624" stroke="#E5C56F" stroke-width="3"/>
+    <path d="M-18,0 L-5,14 L20,-14" fill="none" stroke="#6EE7B7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="0" y="365" width="800" height="85" fill="url(#btm_okcp)"/>
+  <text x="40" y="415" fill="#FCF9F3" font-family="'Inter', system-ui, sans-serif" font-size="22" font-weight="800">Okta Certified Professional Track</text>
+  <text x="760" y="415" text-anchor="end" fill="#E5C56F" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5px">WORKFORCE IAM</text>
+</svg>

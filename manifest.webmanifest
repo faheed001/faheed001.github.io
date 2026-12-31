@@ -1,0 +1,25 @@
+{
+  "name": "The Ayaan Foundation | Executive Education",
+  "short_name": "The Ayaan Foundation",
+  "description": "Live, mentor-led Enterprise IAM, PAM & Zero Trust cohorts with dedicated tenant labs (SailPoint, CyberArk, Saviynt, Entra ID, Delinea, BeyondTrust).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5EFE6",
+  "theme_color": "#14213D",
+  "categories": ["education", "business", "productivity"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/og-cover.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}

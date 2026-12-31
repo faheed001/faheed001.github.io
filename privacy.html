@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="/js/posthog.js"></script>
+<script>
+  (function() {
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.dataset.theme = saved;
+      } else {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch (e) {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Privacy Policy | The Ayaan Foundation</title>
+<meta name="description" content="The Ayaan Foundation executive education privacy policy detailing our data protection standards, GDPR and CCPA compliance, and student confidentiality.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5EFE6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1624">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.min.css?v=2.7.1">
+<style>
+.legal-page {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+.legal-header {
+  padding: 130px 0 50px;
+  background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.16), transparent 70%);
+  border-bottom: 1px solid var(--line);
+}
+[data-theme="light"] .legal-header {
+  background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.16), transparent 70%), radial-gradient(circle at 85% 20%, rgba(252, 249, 243, 0.78), transparent 65%), #F5EFE6;
+}
+.legal-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brand);
+  background: rgba(212, 175, 55, 0.20);
+  padding: 4px 12px;
+  border-radius: 99px;
+  margin-bottom: 14px;
+}
+.legal-content {
+  padding: 60px 0 100px;
+  max-width: 820px;
+  margin: 0 auto;
+  line-height: 1.75;
+}
+.legal-content h2 {
+  font-size: 1.55rem;
+  font-weight: 800;
+  margin: 40px 0 16px;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+.legal-content p {
+  color: var(--muted);
+  margin-bottom: 20px;
+  font-size: 1.02rem;
+}
+.legal-content ul {
+  color: var(--muted);
+  margin: 0 0 24px 20px;
+  padding: 0;
+}
+.legal-content li {
+  margin-bottom: 10px;
+}
+.legal-callout {
+  padding: 20px 24px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  border-left: 4px solid var(--brand);
+  margin: 28px 0;
+}
+.legal-callout b {
+  color: var(--text);
+}
+[data-theme="light"] .legal-callout {
+  background: #ECE2D2;
+  border-left-color: var(--brand);
+}
+[data-theme="light"] nav.nav {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom-color: var(--line);
+}
+[data-theme="light"] footer {
+  background: #ECE2D2 !important;
+  color: var(--muted) !important;
+  border-top-color: var(--line) !important;
+}
+</style>
+</head>
+<body class="legal-page">
+
+<!-- Navbar -->
+<nav class="nav" style="backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line);">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;">
+    <a class="logo" href="/" aria-label="The Ayaan Foundation home">
+      <img src="/images/logo-icon.png" alt="The Ayaan Foundation Logo" width="40" height="40" style="display:inline-block;vertical-align:middle;object-fit:contain;">
+      <span>The Ayaan Foundation</span><em></em>
+    </a>
+    <div class="nav-actions">
+      <a class="btn btn-outline btn-sm" href="/">Back to Home</a>
+      <a class="btn btn-primary btn-sm" href="/#courses">Enroll now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header -->
+<header class="legal-header">
+  <div class="wrap" style="max-width:820px;margin:0 auto;">
+    <span class="legal-badge">Governance &bull; Compliance</span>
+    <h1 style="font-size:clamp(2.2rem, 5vw, 3.2rem);font-weight:800;letter-spacing:-0.03em;margin-bottom:12px;">Privacy Policy</h1>
+    <p style="color:var(--muted);font-size:1.05rem;">Last Updated: September 22, 2026 &bull; Effective Date: September 22, 2026</p>
+  </div>
+</header>
+
+<!-- Main Body -->
+<main class="wrap legal-content">
+  <div class="legal-callout">
+    <b>Executive Summary:</b> The Ayaan Foundation is committed to safeguarding student and prospective applicant data. We never sell personal information, we utilize enterprise-grade encryption (TLS 1.3, AES-256), and we adhere strictly to the European Union General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA).
+  </div>
+
+  <h2>1. Who We Are</h2>
+  <p>
+    The Ayaan Foundation ("we", "us", or "our"), an executive education institute registered as an MSME under the Ministry of Micro, Small &amp; Medium Enterprises, Govt. of India (Udyam Registration No: <code>UDYAM-TN-13-0042985</code>), conducts masterclasses, verified credentialing registries, and live cohort environments for senior technical and product leaders. Our registered headquarters is located at No. 119, 5th Street, Defence Colony, Guduvanchery, Chengalpattu &ndash; 603202, Tamil Nadu, India.
+  </p>
+
+  <h2>2. Personal Data We Collect</h2>
+  <p>Depending on your interaction with our platforms, we collect:</p>
+  <ul>
+    <li><b>Applicant &amp; Account Information:</b> Full name, work email address, phone number, corporate employer, current engineering or product management seniority level, and LinkedIn profile URL.</li>
+    <li><b>Cohort Telemetry &amp; Learning Activity:</b> Attendance in live sessions, assignment and capstone project submissions, code repository pull requests, and peer architecture review feedback.</li>
+    <li><b>Billing &amp; Financial Information:</b> Payment transactions are processed securely via Stripe. We do not store raw credit card numbers or banking secrets on our servers.</li>
+    <li><b>Technical Device Data:</b> IP address, browser type, operating system version, time zone, and anonymized interaction metrics.</li>
+  </ul>
+
+  <h2>3. How We Use Your Data</h2>
+  <p>Your data is processed strictly for the following operational purposes:</p>
+  <ul>
+    <li>Facilitating admissions review and matching you with suitable cohort tracks.</li>
+    <li>Conducting live video masterclasses, breakout sessions, and instructor office hours.</li>
+    <li>Evaluating capstone deliverables and issuing cryptographically verified graduation credentials.</li>
+    <li>Communicating critical cohort updates, schedule changes, and technical telemetry alerts.</li>
+    <li>Protecting against fraud, security incidents, and unauthorized platform access.</li>
+  </ul>
+
+  <h2>4. Cookies &amp; Tracking Technologies</h2>
+  <p>
+    We utilize essential session cookies for authentication, theme preference persistence (<code>localStorage</code>), and consent-gated product analytics (including PostHog hosted in the United States at <code>us.i.posthog.com</code>) to monitor application reliability, error telemetry, and aggregated feature usage. Analytics capturing and persistence remain disabled by default until you explicitly choose &ldquo;Accept all&rdquo; in our Cookie Consent Banner, honor browser Do Not Track / Global Privacy Control signals, mask form inputs by default, and exclude administrative dashboards from session replay. You may update your preferences at any time via our Cookie Consent controls or your browser settings.
+  </p>
+
+  <h2>5. Data Retention &amp; Security</h2>
+  <p>
+    We retain student project artifacts and credential verification records for as long as your credential remains active and verifiable. Non-enrolled prospective leads are archived after 24 months. All data in transit is encrypted using TLS 1.3, and data at rest is encrypted using AES-256.
+  </p>
+
+  <h2>6. Your Legal Rights (GDPR &amp; CCPA)</h2>
+  <p>Under applicable international privacy regulations, you maintain the following rights:</p>
+  <ul>
+    <li>The right to access and receive a portable copy of your personal data.</li>
+    <li>The right to rectify inaccurate or incomplete records.</li>
+    <li>The right to request complete erasure of your personal data ("Right to be Forgotten").</li>
+    <li>The right to withdraw consent or object to automated profiling.</li>
+  </ul>
+
+  <h2>7. Contact Our Privacy Office</h2>
+  <p>
+    If you have inquiries, data requests, or wish to exercise your legal privacy rights, contact our Data Protection Officer directly:
+  </p>
+  <div class="legal-callout">
+    <b>The Ayaan Foundation &mdash; Data Privacy Office</b><br>
+    Registered Headquarters:<br>
+    No. 119, 5th Street, Defence Colony<br>
+    Guduvanchery, Chengalpattu &ndash; 603202, Tamil Nadu, India<br>
+    MSME Udyam Reg: <code>UDYAM-TN-13-0042985</code><br>
+    Admissions &amp; Privacy Desk: <a href="tel:+917449212942" style="color:var(--brand);text-decoration:underline;display:inline-block;padding:4px 0;">+91 74492 12942</a> (Mon&ndash;Sat, 9:00 AM&ndash;8:00 PM IST)<br>
+    Email: <a href="mailto:theAyaanFoundation15@gmail.com" style="color:var(--brand);text-decoration:underline;display:inline-block;padding:4px 0;">theayaanfoundation15@gmail.com</a><br>
+    Response window: Within 48 business hours.
+  </div>
+</main>
+
+<!-- Footer -->
+<footer style="padding:48px 0;text-align:center;border-top:1px solid var(--line);font-size:0.9rem;color:var(--muted);background:var(--surface);">
+  <div class="wrap">
+    &copy; 2026 The Ayaan Foundation. All rights reserved. &bull; MSME Udyam Reg: <code>UDYAM-TN-13-0042985</code><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:8px;"><a href="/terms" style="color:var(--brand);text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Terms of Service</a><a href="/" style="color:var(--brand);text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Home</a><a href="https://www.linkedin.com/company/ayaanfoundation/" target="_blank" rel="noopener noreferrer" style="color:var(--brand);text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">LinkedIn</a><a href="https://www.instagram.com/theayaanfoundation15?jplx=bDIyZmczOHV4MW1v" target="_blank" rel="noopener noreferrer" style="color:var(--brand);text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Instagram</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

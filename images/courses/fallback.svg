@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1624"/>
+      <stop offset="55%" stop-color="#14213D"/>
+      <stop offset="100%" stop-color="#1E3054"/>
+    </linearGradient>
+    <linearGradient id="g_ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C56F"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#g)"/>
+  <circle cx="400" cy="220" r="110" fill="none" stroke="url(#g_ring)" stroke-width="2" opacity="0.45"/>
+  <text x="400" y="232" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="36" font-weight="800" fill="#FCF9F3" text-anchor="middle" dominant-baseline="middle" letter-spacing="-0.5px">The Ayaan Foundation</text>
+  <text x="400" y="276" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="700" fill="#E5C56F" text-anchor="middle" letter-spacing="2px">ENTERPRISE IAM &amp; PAM LAB</text>
+</svg>

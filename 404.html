@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="/js/posthog.js"></script>
+<script>
+  (function() {
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.dataset.theme = saved;
+      } else {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch (e) {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>404 Page Not Found | The Ayaan Foundation</title>
+<meta name="description" content="The requested page could not be located on The Ayaan Foundation executive education platform.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5EFE6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1624">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.min.css?v=2.7.1">
+<style>
+.page-404 {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background: radial-gradient(circle at 50% 30%, rgba(212, 175, 55, 0.18) 0%, transparent 60%), #0F1624;
+  color: #F5EFE6;
+  overflow: hidden;
+  transition: background 0.3s, color 0.3s;
+}
+[data-theme="light"] .page-404 {
+  background: radial-gradient(circle at 50% 30%, rgba(212, 175, 55, 0.16) 0%, transparent 60%), radial-gradient(circle at 80% 70%, rgba(252, 249, 243, 0.78) 0%, transparent 60%), #F5EFE6;
+  color: #14213D;
+}
+.hero-404 {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 24px 60px;
+  position: relative;
+  z-index: 2;
+}
+.box-404 {
+  max-width: 620px;
+  width: 100%;
+  margin: 0 auto;
+}
+.code-404 {
+  font-family: var(--display);
+  font-size: clamp(6rem, 16vw, 10.5rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, #14213D 15%, #8F6A16 55%, #C99E3D 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 12px 32px rgba(143, 106, 22, 0.18);
+  margin-bottom: 8px;
+}
+[data-theme="dark"] .code-404 {
+  background: linear-gradient(135deg, #D4AF37 20%, #F5EFE6 60%, #E5C56F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 42px rgba(212, 175, 55, 0.30);
+}
+[data-theme="light"] .code-404 {
+  text-shadow: none;
+}
+.badge-404 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 99px;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #FCA5A5;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 20px;
+}
+[data-theme="light"] .badge-404 {
+  background: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.25);
+  color: #DC2626;
+}
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #EF4444;
+  box-shadow: 0 0 8px #EF4444;
+}
+.title-404 {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+[data-theme="light"] .title-404 {
+  color: #14213D;
+}
+.desc-404 {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+[data-theme="light"] .desc-404 {
+  color: #46536E;
+}
+.actions-404 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.nav-links-404 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+[data-theme="light"] .nav-links-404 {
+  border-top-color: rgba(143, 106, 22, 0.16);
+  color: #46536E;
+}
+.nav-links-404 a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+[data-theme="light"] .nav-links-404 a:hover {
+  color: #8F6A16;
+}
+nav.nav {
+  background: rgba(15, 22, 36, 0.90);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+}
+[data-theme="light"] nav.nav {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom-color: rgba(143, 106, 22, 0.14);
+}
+[data-theme="light"] footer {
+  background: #ECE2D2 !important;
+  color: #46536E !important;
+  border-top-color: rgba(143, 106, 22, 0.14) !important;
+}
+</style>
+</head>
+<body class="page-404">
+
+<!-- Navigation -->
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="The Ayaan Foundation home">
+      <img src="/images/logo-icon.png" alt="The Ayaan Foundation Logo" width="40" height="40" style="display:inline-block;vertical-align:middle;object-fit:contain;">
+      <span>The Ayaan Foundation</span><em></em>
+    </a>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm" href="/">Return to Home</a>
+    </div>
+  </div>
+</nav>
+
+<!-- 404 Hero Stage -->
+<main class="hero-404">
+  <div class="box-404">
+    <div class="badge-404">
+      <span class="badge-dot"></span>
+      ERROR 404: ROUTE NOT LOCATED
+    </div>
+    <div class="code-404">404</div>
+    <h1 class="title-404">Page Coordinate Lost</h1>
+    <p class="desc-404">
+      The course page or certification resource you are looking for has been moved, archived, or does not exist in this deployment.
+    </p>
+    <div class="actions-404">
+      <a class="btn btn-primary" href="/" style="height:50px;padding:0 28px;font-size:1rem;">Return to Homepage &rarr;</a>
+      <a class="btn btn-outline" href="/#courses" style="height:50px;padding:0 24px;font-size:1rem;">Explore Cohorts</a>
+    </div>
+    <div class="nav-links-404">
+      <span>Quick links:</span>
+      <a href="/#courses">Executive Courses</a>
+      <a href="/#classroom">Live Classroom</a>
+      <a href="/#why">Why Ayaan</a>
+      <a href="/#stories">Alumni Outcomes</a>
+      <a href="/#contact">Admissions Advisor</a>
+    </div>
+  </div>
+</main>
+
+<!-- Simple Footer -->
+<footer style="padding:28px 0;text-align:center;border-top:1px solid rgba(255,255,255,0.06);font-size:0.85rem;color:var(--muted);position:relative;z-index:2;">
+  <div class="wrap">
+    &copy; 2026 The Ayaan Foundation. All rights reserved. <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:8px;"><a href="/privacy" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Privacy Policy</a><a href="/terms" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Terms of Service</a><a href="https://www.linkedin.com/company/ayaanfoundation/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">LinkedIn</a><a href="https://www.instagram.com/theayaanfoundation15?jplx=bDIyZmczOHV4MW1v" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;display:inline-flex;align-items:center;min-height:44px;padding:0 6px;">Instagram</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
