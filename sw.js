@@ -3,13 +3,13 @@
  * Provides intelligent offline caching, fast 3D asset caching, and offline support.
  */
 
-const CACHE_NAME = 'ayaan-cache-v9';
+const CACHE_NAME = 'ayaan-cache-v10';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
-  '/css/style.min.css?v=2.7.1',
+  '/css/style.min.css?v=2.7.2',
   '/css/player.min.css?v=2.7.1',
-  '/js/app.min.js?v=2.7.1',
+  '/js/app.min.js?v=2.7.2',
   '/js/spatial-3d.js?v=2.7.1',
   '/js/spatial-card-engine.js?v=2.7.1',
   '/manifest.webmanifest'
